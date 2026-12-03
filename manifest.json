@@ -1,5 +1,5 @@
 {
-    "version":  "1.1.4",
+    "version":  "1.1.5",
     "baseUrl":  "https://raw.githubusercontent.com/turki-basha/UpdaterA/main",
     "files":  {
                   "assets_atlas_a":  {
@@ -34,8 +34,8 @@
                                 },
                   "core":  {
                                "name":  "core.pak",
-                               "sha256":  "14bb4e4053690b9d44f000d794a3c2ff9f44947539a5af54b34b38aa49bf9aad",
-                               "size":  1231244
+                               "sha256":  "7f8e502a8603bfbe79518fb85fe6bc829d6f094931c9137c61209b80120820b8",
+                               "size":  1231276
                            }
               }
 }
